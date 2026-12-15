@@ -1,6 +1,6 @@
 # VirusTotal Context Scanner
 
-A small Windows utility for checking files through VirusTotal — just right-click a file in File Explorer and see the result.
+A small Windows utility for checking files through VirusTotal - just right-click a file in File Explorer and see the result.
 
 ## What it does
 - Adds an option to the Windows context menu
